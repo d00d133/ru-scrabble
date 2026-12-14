@@ -12,3 +12,7 @@
 grep -xc 'слово' scrabble_ru.txt          # есть ли слово
 grep -E '^к.т.$' scrabble_ru.txt           # поиск по маске
 ```
+
+## История игр Словобола
+
+`games/game_history_slo_prod.zip` — выгрузка партий (slo_prod от 2026-12-13): games, players, moves, words, player_moves, events. Описание полей — в README.md внутри архива.
